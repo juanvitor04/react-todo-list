@@ -1,16 +1,68 @@
-# React + Vite
+# ✅ React Todo List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Lista de tarefas desenvolvida com React.js, permitindo adicionar, editar e remover tarefas de forma simples e intuitiva.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologias
 
-## React Compiler
+- [React.js](https://react.dev/) — biblioteca para construção de interfaces
+- [Vite](https://vitejs.dev/) — bundler e ambiente de desenvolvimento
+- [React Icons](https://react-icons.github.io/react-icons/) — ícones (FaPlus, FaEdit, FaWindowClose)
+- [PropTypes](https://www.npmjs.com/package/prop-types) — validação de props
+- CSS puro — estilização dos componentes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ➕ Adicionar nova tarefa
+- ✏️ Editar tarefa existente (clicando no ícone de edição)
+- 🗑️ Remover tarefa
+- 🔒 Impede duplicatas na lista
+
+---
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── components/
+│   └── Tarefas/
+│       ├── Tarefas.jsx
+│       └── Tarefas.css
+├── containers/
+│   └── Main/
+│       ├── Main.jsx
+│       └── Main.css
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## ⚙️ Como rodar
+
+**Pré-requisitos:** Node.js instalado
+
+```bash
+# Clone o repositório
+git clone https://github.com/juanvitor04/react-todo-list.git
+
+# Acesse a pasta
+cd react-todo-list
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
+npm run dev
+```
+
+Acesse em: `http://localhost:5173`
+
+---
+
+## 👤 Autor
+
+Feito por **João Vitor** — [GitHub](https://github.com/juanvitor04) · [LinkedIn](https://linkedin.com/in/joao-vitor-prazeres-da-silva)
